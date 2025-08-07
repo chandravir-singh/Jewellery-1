@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aadya Sutra – Jewels & More ✨</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #fcfaf8;
+      color: #282019;
+    }
+    header {
+      background: linear-gradient(90deg, #dfa457 0%, #e3dad6 100%);
+      color: #553720;
+      text-align: center;
+      padding: 52px 0 30px 0;
+      letter-spacing: 0.01em;
+    }
+    header h1 {
+      font-size: 2.3em;
+      font-weight: 800;
+      margin-bottom: 0.15em;
+      letter-spacing: 0.03em;
+    }
+    header p {
+      font-size: 1.15em;
+      color: #947244;
+      margin-bottom: 0.8em;
+    }
+    nav {
+      background: #fff2e0;
+      box-shadow: 0 2px 12px #edddb633;
+      text-align: center;
+      position: sticky; top: 0; z-index: 100;
+      padding: 0.95em 0;
+    }
+    nav a {
+      color: #b9894a;
+      margin: 0 1.2em;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 1em;
+      transition: color 0.2s;
+      letter-spacing: 0.01em;
+    }
+    nav a:hover {
+      color: #dfa457;
+    }
+    section {
+      max-width: 1080px;
+      margin: 2.6em auto;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 2px 12px #eac78233;
+      padding: 2.1em 1.4em 2em;
+    }
+    h2 {
+      color: #b58a53;
+      font-size: 1.32em;
+      margin-top: 0;
+    }
+    .about {
+      text-align: center;
+      margin-bottom: 2em;
+    }
+    .about strong {
+      color: #c07a29;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+      gap: 1.5em;
+      margin-bottom: 2.2em;
+      margin-top: 1em;
+    }
+    .product-card {
+      background: #fff9ef;
+      border-radius: 11px;
+      box-shadow: 0 1px 8px #eac36b40;
+      padding: 1em 1em 1.4em;
+      text-align: center;
+      position: relative;
+      transition: box-shadow 0.19s;
+    }
+    .product-card:hover {
+      box-shadow: 0 4px 24px #edb66265;
+    }
+    .product-card img {
+      width: 100%;
+      max-width: 190px;
+      max-height: 140px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin: 0 auto 1em;
+      background: #fff;
+    }
+    .product-card h3 {
+      margin-top: 0.1em;
+      font-size: 1.1em;
+      color: #915d16;
+      letter-spacing: 0.01em;
+    }
+    .product-card p {
+      color: #866944;
+      font-size: 0.98em;
+      margin-bottom: 1em;
+    }
+    .product-card .price {
+      color: #b9894a;
+      font-weight: 700;
+      font-size: 1.07em;
+      display: block;
+      margin-bottom: 0.5em;
+    }
+    .features-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+      gap: 1.2em;
+      margin-top: 0.8em;
+    }
+    .feature-item {
+      background: #fdefd3;
+      border-radius: 9px;
+      padding: 1.2em 1em .95em;
+      text-align: center;
+      box-shadow: 0 1px 4px #eac06f55;
+      font-size: 1em;
+      color: #8e722f;
+    }
+    .contact-area {
+      max-width: 400px;
+      margin: 0 auto;
+      margin-top: 2em;
+    }
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1em;
+    }
+    .contact-form input, .contact-form textarea {
+      border: 1px solid #f3ce98;
+      border-radius: 7px;
+      padding: 10px;
+      font-size: 1em;
+    }
+    .contact-form button {
+      background: linear-gradient(90deg, #dfa457 0%, #caccdb 100%);
+      color: #744c12;
+      font-weight: 700;
+      border: none;
+      border-radius: 8px;
+      font-size: 1.07em;
+      padding: .88em;
+      cursor: pointer;
+      transition: background 0.17s;
+    }
+    .contact-form button:hover {
+      background: linear-gradient(90deg,#caccdb 0%,#dfa457 100%);
+      color: #816b45;
+    }
+    footer {
+      background: #7c5a2a;
+      color: #fff;
+      text-align: center;
+      font-size: .97em;
+      padding: 1.2em 0 1em;
+      margin-top: 2em;
+      letter-spacing: 0.06em;
+    }
+    @media (max-width: 750px) {
+      header h1 { font-size: 1.17em; }
+      section { margin: 1.1em .5em; }
+      .gallery, .features-list { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Aadya Sutra – Jewels & More ✨</h1>
+    <p>
+      <strong>Where elegance meets craftsmanship. 💍</strong><br>
+      We’re delighted to help you find the perfect piece for every occasion.
+    </p>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#gallery">Jewelry</a>
+    <a href="#features">Why Aadya Sutra?</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="about" id="about">
+    <h2>About Aadya Sutra</h2>
+    <p>
+      <strong>Aadya Sutra</strong> celebrates the timeless beauty of skilled jewelry making.  
+      Each piece is a fusion of elegant design and master craftsmanship — from everyday essentials to head-turning occasion-wear.  
+      Our collection is handpicked and customizable. We believe jewelry isn’t just adornment — it’s a story, an emotion, an heirloom.<br>
+      <br>
+      <em>Your search for the perfect jewel ends here.</em>
+    </p>
+  </section>
+
+  <section id="gallery">
+    <h2>Jewelry Gallery</h2>
+    <div class="gallery">
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=400&q=80" alt="Gold Bangle">
+        <h3>Regalia Gold Bangle</h3>
+        <p>Classic design, 22k hallmarked, can be customized to your wrist size.</p>
+        <span class="price">₹28,500</span>
+      </div>
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=400&q=80" alt="Diamond Earrings">
+        <h3>Solitaire Sparkle Earrings</h3>
+        <p>Sleek diamond studs. Available in white, rose, or yellow gold.</p>
+        <span class="price">₹19,200</span>
+      </div>
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=400&q=80" alt="Pearl Necklace">
+        <h3>Heritage Pearl Necklace</h3>
+        <p>Multi-strand freshwater pearls with intricate clasp. Custom lengths offered.</p>
+        <span class="price">₹17,900</span>
+      </div>
+      <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1514986888952-bd6aa4a327ef?auto=format&fit=crop&w=400&q=80" alt="Gemstone Pendant">
+        <h3>Floral Gemstone Pendant</h3>
+        <p>Natural stones set in floral gold motif; chain length customizable.</p>
+        <span class="price">₹8,600</span>
+      </div>
+    </div>
+    <div style="text-align:center;color:#ab813c;margin-top:1em;font-size:1.04em;">
+      Looking for something special or bespoke? We love custom orders!
+    </div>
+  </section>
+
+  <section id="features">
+    <h2>Why Choose Aadya Sutra?</h2>
+    <div class="features-list">
+      <div class="feature-item">
+        <strong>Certified & Authentic</strong><br>
+        Every jewel is certified; only hallmarked gold & ethically sourced stones.
+      </div>
+      <div class="feature-item">
+        <strong>Customization</strong><br>
+        Sizes, motifs, metal finishes, and stone choices — tailor anything!
+      </div>
+      <div class="feature-item">
+        <strong>Craftsmanship & Quality</strong><br>
+        Our artisans are nationally awarded, ensuring precision and perfection.
+      </div>
+      <div class="feature-item">
+        <strong>Bespoke Gifting</strong><br>
+        Unique packaging and personal notes for special occasions.
+      </div>
+      <div class="feature-item">
+        <strong>Consultation & Guidance</strong><br>
+        Not sure what to pick? Our team assists with styling and value.
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact / Share Your Query</h2>
+    <div class="contact-area">
+      <p>
+        Our team is delighted to help you find (or create) the perfect jewel for every moment.
+        <br><br>Please leave your query below, and we’ll reach you shortly.
+      </p>
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you for your query! Our team will reach out soon.');">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Describe your need, product interest or custom request..." rows="5" required></textarea>
+        <button type="submit">Send Query</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2025 Aadya Sutra – Jewels & More • Where Elegance Meets Craftsmanship
+  </footer>
+</body>
+</html>
